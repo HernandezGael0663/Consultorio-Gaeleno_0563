@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PACIENTES</title>
+    <style>
+        /* Pantalla acomodada, tipo de letra y su tamaño */
+        body {
+            font-family: 'Times New Roman', sans-serif;
+            margin: 0;
+            padding: 15px;
+            color: #2c3e50;
+        }
+        /* Color de encabezado y su tamaño,color de texto, bordes y tamaño */ 
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            border-color:black;
+            padding-bottom: 10px;
+            font-size: 22pt;
+        }
+        /* Tabla:tamaño y bordes */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            font-size: 8.5pt;
+        }
+        /* Colores, margenes y diseño de la tabla */
+        th {
+            background-color: #34495e;
+            color: white;
+            padding: 12px 6px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        /* Espaciado y alineado de la tabla */
+        td {
+            padding: 10px 6px;
+            text-align: center;
+            border: 1px solid #d5dbdb;
+            vertical-align: middle;
+        }
+          </style>
+</head>
+<body>
+    <h1>PACIENTES</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre Completo</th>
+                <th>Fecha Nac.</th>
+                <th>CURP</th>
+                <th>Género</th>
+                <th>Teléfono</th>
+                <th>Correo Electrónico</th>
+                <th>Dirección</th>
+                <th>Tipo Sangre</th>
+                <th>Contacto Emergencia</th>
+                <th>Seguro Médico / Póliza</th>
+                <th>Observaciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+            <tr>
+                <td>PAC-001</td>
+                <td><b>Juan Carlos García López</b></td>
+                <td>12-05-1985</td>
+                <td>GALJ850512HDFRRN01</td>
+                <td>Masculino</td>
+                <td>55-1234-5678</td>
+                <td>juan.garcia@gmail.com</td>
+                <td>Av. Reforma 123, Col Centro, CDMX</td>
+                <td class="blood">O+</td>
+                <td>María López (Madre) 55-9876-5432</td>
+                <td>AXA - Póliza: 998877</td>
+                <td>Hipertenso, Fumador, Alergia -> Penicilina</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-002</td>
+                <td><b>Ana Karen Martínez Ruiz</b></td>
+                <td>23-08-1992</td>
+                <td>MARA920823MDFRRSO5</td>
+                <td>Femenino</td>
+                <td>55-2233-4455</td>
+                <td>ana.mtz@email.com</td>
+                <td>Calle Itzale 45, Col Juárez, CDMX</td>
+                <td>A+</td>
+                <td>Pedro Martínez (Padre) 55-1122-3344</td>
+                <td>Metlife - Póliza: 554433</td>
+                <td>Asma, Vegetariana, Alergia -> Polen</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-003</td>
+                <td><b>Roberto Villa Gomis</b></td>
+                <td>30-01-1970</td>
+                <td>VIGR700130HDFRRM09</td>
+                <td>Masculino</td>
+                <td>55-6677-8899</td>
+                <td>r.villa@email.com</td>
+                <td>Sierra Madre 210, Col Juárez, CDMX</td>
+                <td>B-</td>
+                <td>María Villa (Hija) 55-4455-6677</td>
+                <td>GNP - Póliza: 121234</td>
+                <td>Diabetes, Obesidad, Sedentario</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-004</td>
+                <td><b>Sofía Hernández Sosa</b></td>
+                <td>05-11-2000</td>
+                <td>HESS001105MDFRRY02</td>
+                <td>Femenino</td>
+                <td>55-9988-7766</td>
+                <td>sofia.hdez@email.com</td>
+                <td>Lago Constanza 8, Col Anáhuac, CDMX</td>
+                <td>O+</td>
+                <td>Luis Hernández (Hermano) 55-8877-9900</td>
+                <td>N/A (Particular)</td>
+                <td>Migraña, Atleta, Alergia -> Nueces</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-005</td>
+                <td><b>Diego Sánchez Pineda</b></td>
+                <td>14-03-1995</td>
+                <td>SAPD950314HDFRRP04</td>
+                <td>Masculino</td>
+                <td>55-4433-2211</td>
+                <td>diego.sp@email.com</td>
+                <td>Insurgentes Sur 1500, Col Del Valle</td>
+                <td>AB+</td>
+                <td>Carmen Pineda (Madre) 55-6655-4433</td>
+                <td>Monterrey NyL - Póliza: 776655</td>
+                <td>Gastritis, Alergia -> Lactosa</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-006</td>
+                <td><b>Elena Torres Blanca</b></td>
+                <td>22-07-1988</td>
+                <td>TOBE880722MDFRRLB08</code></td>
+                <td>Femenino</td>
+                <td>55-7711-2233</td>
+                <td>elena.torres@email.com</td>
+                <td>Calle 10 #402, Col San Pedro, CDMX</td>
+                <td>A-</td>
+                <td>Javier Torres (Esposo) 55-3322-1100</td>
+                <td>Bupa - Póliza: 334455</td>
+                <td>Embarazo, Hipotiroidismo, Alergia -> Polvo</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-007</td>
+                <td><b>Ricardo Munguía Trejo</b></td>
+                <td>18-12-1965</td>
+                <td>MUTR651218HDFRRM03</td>
+                <td>Masculino</td>
+                <td>55-8899-0011</td>
+                <td>ric.mung@email.com</td>
+                <td>Paseo de Álamos 12, Col Florida, CDMX</td>
+                <td>O-</td>
+                <td>Rosa Trejo (Hermana) 55-0011-2233</td>
+                <td>N/A (Particular)</td>
+                <td>Artritis, Colesterol alto, Ex-fumador</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-008</td>
+                <td><b>Valeria Rico Mendoza</b></td>
+                <td>02-02-2005</td>
+                <td>RIVM050202MDFRRN07</td>
+                <td>Femenino</td>
+                <td>55-8899-1155</td>
+                <td>vale.rico@email.com</td>
+                <td>Cerrada del Sol 4, Col Florida, CDMX</td>
+                <td>B+</td>
+                <td>Mónica Mendoza (Madre) 55-2244-4466</td>
+                <td>Inbulsa - Póliza: 228844</td>
+                <td>Anemia, Estudiante, Alergia -> Mariscos</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-009</td>
+                <td><b>Fernando Castro Silva</b></td>
+                <td>10-10-1978</td>
+                <td>CASF781010HDFRRS01</td>
+                <td>Masculino</td>
+                <td>55-6622-4488</td>
+                <td>fcastro@email.com</td>
+                <td>Av. Universidad 300, Col Copilco, CDMX</td>
+                <td>O+</td>
+                <td>Silvia Silva (Madre) 55-3366-9911</td>
+                <td>AXA - Póliza: 110022</td>
+                <td>Insomnio, Estrés, Alergia -> Látex</td>
+            </tr>
+            
+            <tr>
+                <td>PAC-010</td>
+                <td><b>Gabriela Nuñez Duarte</b></td>
+                <td>25-04-1988</td>
+                <td>NUDG880425MDFRRD06</td>
+                <td>Femenino</td>
+                <td>55-4400-1177</td>
+                <td>gabynunez@email.com</td>
+                <td>Calle Luna 99, Col Guerrero, CDMX</td>
+                <td>A+</td>
+                <td>José Nuñez (Padre) 55-7744-1100</td>
+                <td>GNP - Póliza: 994411</td>
+                <td>Dermatitis, Alergia -> Gatos</td>
+            </tr>
+            
+        </tbody>
+    </table>
+</body>
+</html>

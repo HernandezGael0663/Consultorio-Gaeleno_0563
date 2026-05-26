@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>HISTORIAL - Consultorio GALENO</title>
+    <style>
+        /* Pantalla acomodada, tipo de letra y su tamaño */
+        body {
+            font-family: 'Times New Roman', sans-serif;
+            margin: 0;
+            padding: 15px;
+            color: #2c3e50;
+        }
+        /* Color de encabezado y su tamaño,color de texto, bordes y tamaño */ 
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            border-color:black;
+            padding-bottom: 10px;
+            font-size: 22pt;
+        }
+        /* Tabla:tamaño y bordes */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            font-size: 8.5pt;
+        }
+        /* Colores, margenes y diseño de la tabla */
+        th {
+            background-color: #34495e;
+            color: white;
+            padding: 12px 6px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        /* Espaciado y alineado de la tabla */
+        td {
+            padding: 10px 6px;
+            text-align: center;
+            border: 1px solid #d5dbdb;
+            vertical-align: middle;
+        }
+          </style>
+</head>
+<body>
+    <h1>HISTORIAL DE CITAS Y PAGOS</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>ID Cita</th>
+                <th>Fecha/Hora</th>
+                <th>Paciente</th>
+                <th>Motivo / Estudio</th>
+                <th>Laboratorio</th>
+                <th>Resultado</th>
+                <th>Monto</th>
+                <th>Estatus Pago</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Cita-001</td>
+                <td>15-02-26 | 09:00am</td>
+                <td>PAC-001</td>
+                <td>Exudado Faríngeo</td>
+                <td>Chopo</td>
+                <td>Positivo a Estreptococo</td>
+                <td>$850.00</td>
+                <td><b>Pagado</b></td>
+            </tr>
+            <tr>
+                <td>Cita-002</td>
+                <td>15-02-26 | 10:30am</td>
+                <td>PAC-002</td>
+                <td>Espirometría</td>
+                <td>Salud Digna</td>
+                <td>Capacidad pulmonar 85%</td>
+                <td>$600.00</td>
+                <td><b>Pagado</b></td>
+            </tr>
+            <tr>
+                <td>Cita-003</td>
+                <td>15-02-26 | 11:30am</td>
+                <td>PAC-003</td>
+                <td>Química Sanguínea</td>
+                <td>Chopo</td>
+                <td>Glucosa: 185 mg/dL (Alta)</td>
+                <td>$1,200.00</td>
+                <td>Pendiente</td>
+            </tr>
+            <tr>
+                <td>Cita-004</td>
+                <td>16-02-26 | 08:30am</td>
+                <td>PAC-004</td>
+                <td>Tomografía (TAC)</td>
+                <td>Olarte</td>
+                <td>Sin hallazgos patológicos</td>
+                <td>$950.00</td>
+                <td><b>Pagado</b></td>
+            </tr>
+            <tr>
+                <td>Cita-005</td>
+                <td>16-02-26 | 11:00am</td>
+                <td>PAC-005</td>
+                <td>Endoscopía</td>
+                <td>Salud Digna</td>
+                <td>Úlcera gástrica detectada</td>
+                <td>$3,500.00</td>
+                <td>En proceso</td>
+            </tr>
+            <tr>
+                <td>Cita-006</td>
+                <td>16-02-26 | 12:30pm</td>
+                <td>PAC-006</td>
+                <td>Ultrasonido Obstétrico</td>
+                <td>Chopo</td>
+                <td>Frecuencia cardiaca fetal normal</td>
+                <td>$1,100.00</td>
+                <td><b>Pagado</b></td>
+            </tr>
+            <tr>
+                <td>Cita-007</td>
+                <td>17-02-26 | 10:00am</td>
+                <td>PAC-007</td>
+                <td>Factor Reumatoide</td>
+                <td>Olarte</td>
+                <td>Resultado: 45 UI/mL (Positivo)</td>
+                <td>$1,700.00</td>
+                <td><b>Pagado</b></td>
+            </tr>
+            <tr>
+                <td>Cita-008</td>
+                <td>17-02-26 | 04:00pm</td>
+                <td>PAC-008</td>
+                <td>Biometría Hemática</td>
+                <td>Salud Digna</td>
+                <td>Hemoglobina: 10.2 (Anemia)</td>
+                <td>$750.00</td>
+                <td><b>Pagado</b></td>
+            </tr>
+            <tr>
+                <td>Cita-009</td>
+                <td>18-02-26 | 08:00am</td>
+                <td>PAC-009</td>
+                <td>Polisomnografía</td>
+                <td>Especialistas</td>
+                <td>Apnea obstructiva detectada</td>
+                <td>$1,500.00</td>
+                <td><b>Pagado</b></td>
+            </tr>
+            <tr>
+                <td>Cita-010</td>
+                <td>18-02-26 | 09:30am</td>
+                <td>PAC-010</td>
+                <td>Pruebas Alérgicas</td>
+                <td>Chopo</td>
+                <td>Positivo a Epitelio de Gato</td>
+                <td>$800.00</td>
+                <td><b>Pagado</b></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
